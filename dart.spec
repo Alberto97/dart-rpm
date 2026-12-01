@@ -3,7 +3,7 @@
 %define __os_install_post %{nil}
 
 Name:           dart
-Version:        3.14.1
+Version:        3.14.2
 Release:        1%{?dist}
 Summary:        Dart SDK
 
@@ -40,6 +40,9 @@ cp -pr . %{buildroot}%{_libdir}/dart
 %{_libdir}/dart/*
 
 %changelog
+* Tue Dec 01 2026 Github Actions <github-actions@users.noreply.github.com> - 3.14.2-1
+- Update Dart SDK
+
 * Wed Nov 18 2026 Github Actions <github-actions@users.noreply.github.com> - 3.14.1-1
 - Update Dart SDK
 
